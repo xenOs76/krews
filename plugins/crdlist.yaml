@@ -4,36 +4,29 @@ kind: Plugin
 metadata:
   name: crdlist
 spec:
-  version: v0.3.0
+  version: v0.4.0
   platforms:
     - bin: kubectl-crdlist
-      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.3.0/kubectl-crdlist_0.3.0_Linux_arm64.tar.gz
-      sha256: ea9a242e1befdb2b298ee07352de2471f487a3472d9347357c3d490cb2cdb639
+      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.4.0/kubectl-crdlist_0.4.0_Linux_arm64.tar.gz
+      sha256: b6867c319ee4a2b7e017579f4aa0846b1bf7e5736668209ba63a7efa2d105cc6
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: kubectl-crdlist
-      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.3.0/kubectl-crdlist_0.3.0_Linux_amd64.tar.gz
-      sha256: 10acd081b65e7e9794f5ef713c27db5119c0e0e464d0167f38e88cb134dc0ddb
+      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.4.0/kubectl-crdlist_0.4.0_Linux_amd64.tar.gz
+      sha256: da4a65cb2bd46e2d2da6a287b6fe5ee0c86a35ba1a5c7fcae656202dfd49736e
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: kubectl-crdlist
-      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.3.0/kubectl-crdlist_0.3.0_Darwin_arm64.tar.gz
-      sha256: 640b4bbbe386fb9331f90dac3ce9b1ae3d1adc87ebc2fdc71efb97afcd36d8c6
+      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.4.0/kubectl-crdlist_0.4.0_Darwin_arm64.tar.gz
+      sha256: e10626c4bb84709529e2588801783d80600af08c47390881e80a3d101dc39712
       selector:
         matchLabels:
           os: darwin
           arch: arm64
-    - bin: kubectl-crdlist
-      uri: https://github.com/xenos76/kubectl-crdlist/releases/download/0.3.0/kubectl-crdlist_0.3.0_Darwin_amd64.tar.gz
-      sha256: fca581aaf96376848d31d2cb3311cd07c7f3f757a133d5dd9341583612124867
-      selector:
-        matchLabels:
-          os: darwin
-          arch: amd64
   shortDescription: kubectl-crdlist, CRD visualization plugin for Kubernetes.
   homepage: https://github.com/xenOs76/kubectl-crdlist
   description: kubectl-crdlist, CRD visualization plugin for Kubernetes.
