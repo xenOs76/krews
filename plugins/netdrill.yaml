@@ -4,32 +4,32 @@ kind: Plugin
 metadata:
   name: netdrill
 spec:
-  version: v0.3.1
+  version: v0.3.2
   platforms:
     - bin: kubectl-netdrill
-      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.1/kubectl-netdrill_0.3.1_Linux_arm64.tar.gz
-      sha256: 9c7f80c80a6d329677e3c40c2f258a1b5f464be5bead726ada8e68e36bee8bfd
+      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.2/kubectl-netdrill_0.3.2_Linux_arm64.tar.gz
+      sha256: 58fd1ec5b2bddd554130592cadf6429326436cb5046198bae7eab375f6f8d81f
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: kubectl-netdrill
-      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.1/kubectl-netdrill_0.3.1_Linux_amd64.tar.gz
-      sha256: 667f62f0d27a1ed38d857f5950c0d955be88c60e5fcd6f50139d0fc53d244997
+      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.2/kubectl-netdrill_0.3.2_Linux_amd64.tar.gz
+      sha256: 0bf98728a38d9543dfa39c59e98d1d2b5bd62988b7450be64fbe5b881982d96c
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: kubectl-netdrill
-      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.1/kubectl-netdrill_0.3.1_Darwin_arm64.tar.gz
-      sha256: 8ebdc50b92c9737559627c6b5f8e1fa760acb88e4b39518be5703db2d84145a0
+      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.2/kubectl-netdrill_0.3.2_Darwin_arm64.tar.gz
+      sha256: 8251d17a16057a61fc78c3054e4e2359daef064b8e6aef8128329ccfb10a0daf
       selector:
         matchLabels:
           os: darwin
           arch: arm64
     - bin: kubectl-netdrill
-      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.1/kubectl-netdrill_0.3.1_Darwin_amd64.tar.gz
-      sha256: 52f5351b2e57a61bce10482aedfe818dd2d7942ea7a5c060de73e3a7d510d2bb
+      uri: https://github.com/xenos76/kubectl-netdrill/releases/download/0.3.2/kubectl-netdrill_0.3.2_Darwin_amd64.tar.gz
+      sha256: 217221fbcb86bd2d689fb6be16d882c5a0bcabed2fd1745a78ff10163dc84051
       selector:
         matchLabels:
           os: darwin
